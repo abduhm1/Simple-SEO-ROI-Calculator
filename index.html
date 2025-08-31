@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>SEO ROI Universe</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+     <!-- Aurora Background -->
+    <div class="aurora-background">
+        <div class="aurora-1"></div>
+        <div class="aurora-2"></div>
+        <div class="aurora-3"></div>
+    </div>
+
+    <div class="main-container">
+        <div class="content-box">
+            <!-- Form View -->
+            <div id="form-view">
+                <form class="form-container" id="roi-form">
+                    <div class="title">
+                        <h1>SEO ROI Universe</h1>
+                        <p>Chart your course to profitability and discover your SEO potential.</p>
+                    </div>
+
+                    <div class="input-grid">
+                        <div class="input-field">
+                            <label for="searchVolume">Monthly Search Volume</label>
+                            <div class="input-wrapper">
+                                <span class="input-icon">
+                                    <i class="fas fa-chart-bar"></i>
+                                </span>
+                                <input type="number" id="searchVolume" name="searchVolume" value="10000" placeholder="e.g., 25000">
+                            </div>
+                        </div>
+                        
+                        <div class="input-field">
+                            <label for="targetRank">Target Google Rank</label>
+                            <div class="input-wrapper">
+                                <span class="input-icon">
+                                    <i class="fas fa-bullseye"></i>
+                                </span>
+                                <select id="targetRank" name="targetRank">
+                                    <option value="1">#1</option>
+                                    <option value="2">#2</option>
+                                    <option value="3">#3</option>
+                                    <option value="4">#4</option>
+                                    <option value="5">#5</option>
+                                    <option value="6">#6</option>
+                                    <option value="7">#7</option>
+                                    <option value="8">#8</option>
+                                    <option value="9">#9</option>
+                                    <option value="10">#10</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="input-field">
+                            <label for="conversionRate">Lead/Sale Conversion Rate (%)</label>
+                            <div class="input-wrapper">
+                                <span class="input-icon">
+                                    <i class="fas fa-users"></i>
+                                </span>
+                                <input type="number" id="conversionRate" name="conversionRate" value="3" placeholder="e.g., 3">
+                            </div>
+                        </div>
+                        
+                        <div class="input-field">
+                            <label for="customerLTV">Avg. Customer Lifetime Value ($)</label>
+                            <div class="input-wrapper">
+                                <span class="input-icon">
+                                    <i class="fas fa-dollar-sign"></i>
+                                </span>
+                                <input type="number" id="customerLTV" name="customerLTV" value="500" placeholder="e.g., 500">
+                            </div>
+                        </div>
+                        
+                        <div class="input-field">
+                            <label for="monthlyBudget">Monthly SEO Investment ($)</label>
+                            <div class="input-wrapper">
+                                <span class="input-icon">
+                                    <i class="fas fa-dollar-sign"></i>
+                                </span>
+                                <input type="number" id="monthlyBudget" name="monthlyBudget" value="1500" placeholder="e.g., 1500">
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="calculate-btn">
+                        Calculate Trajectory <i class="fas fa-arrow-right"></i>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Results View (initially hidden) -->
+            <div id="results-view" class="hidden">
+                <div class="results-container">
+                    <div class="results-header">
+                        <div>
+                            <h2>Discovery Report</h2>
+                            <p>Your projected monthly SEO potential.</p>
+                        </div>
+                        <button id="reset-btn" class="reset-btn">
+                            <i class="fas fa-redo"></i> New Calculation
+                        </button>
+                    </div>
+
+                    <div class="results-grid" id="results-cards">
+                        <!-- Results cards will be populated by JavaScript -->
+                    </div>
+
+                    <div class="chart-container">
+                        <h3>12-Month Revenue vs. Investment Projection</h3>
+                        <div class="chart-wrapper">
+                            <canvas id="projection-chart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
